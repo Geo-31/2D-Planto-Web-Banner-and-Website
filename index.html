@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planto – The Smart Plant Companion for a Healthier You</title>
+  <meta name="description" content="Planto is a smart plant companion that waters itself, adapts to your light, and boosts your mood. Meet your greener, healthier life.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="Planto home"><img class="logo__img" src="assets/logo.svg" alt="" width="40" height="36">Planto</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#plants">Plants</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#order" class="btn btn--small">Order now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO + ANIMATED BANNER -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <span class="pill">🌱 Smart plant care, made simple</span>
+        <h1>Grow greener.<br><span class="hl">Feel better.</span></h1>
+        <p class="lead">Planto waters itself, follows the sunlight, and brightens your day — so you get all the joy of plants with none of the guilt.</p>
+        <div class="hero__cta">
+          <a href="#order" class="btn">Get your Planto</a>
+          <a href="#features" class="btn btn--ghost">See features</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>30 days</strong><span>water per fill</span></li>
+          <li><strong>4.9★</strong><span>happy owners</span></li>
+          <li><strong>100%</strong><span>beginner-friendly</span></li>
+        </ul>
+      </div>
+
+      <!-- Adobe Animate banner embedded via iframe -->
+      <div class="banner" id="bannerWrap">
+        <div class="banner__frame" id="bannerFrame">
+          <iframe
+            id="plantoBanner"
+            src="banner/planto_g12.html"
+            title="Planto animated web banner"
+            width="800" height="300"
+            scrolling="no"
+            frameborder="0"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Features</span>
+        <h2>Everything your plant needs, built in</h2>
+        <p>Four smart features that do the hard work for you.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">😊</div>
+          <h3>Mood Boosting</h3>
+          <p>Greenery lowers stress and lifts your mood. Planto keeps your plant thriving so your space always feels fresh and calm.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">💧</div>
+          <h3>Auto Watering</h3>
+          <p>A smart reservoir waters on a schedule. Fill it once and forget about it for up to 30 days — even when you travel.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">☀️</div>
+          <h3>Adjust to Your Light</h3>
+          <p>Built-in light sensing tells you when to move your plant, and the soft grow-light fills in on cloudy days.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">💚</div>
+          <h3>A Healthier You</h3>
+          <p>Cleaner-feeling air, a calmer desk, and a daily reminder to take a breath. Small plant, big wellness win.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--tint" id="how">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps to a happier plant</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><h3>Plant it</h3><p>Drop your favorite plant into the Planto pot with the included soil mix.</p></li>
+        <li><span class="steps__n">2</span><h3>Fill it</h3><p>Fill the reservoir with water. Planto handles the schedule from there.</p></li>
+        <li><span class="steps__n">3</span><h3>Enjoy it</h3><p>Watch it grow and get gentle nudges only when your plant needs you.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PLANTS -->
+  <section class="section" id="plants">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Choose your companion</span>
+        <h2>Pick a Planto that fits your space</h2>
+        <p>Tap a filter to find your match.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter plants">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="desk">Desk</button>
+        <button class="chip" data-filter="shelf">Shelf</button>
+        <button class="chip" data-filter="floor">Floor</button>
+      </div>
+      <div class="plants" id="plantGrid">
+        <article class="plant" data-type="desk"><div class="plant__img" style="--c:#d9f2c9">🌵</div><h3>Planto Mini</h3><p>Perfect for desks &amp; study corners.</p><span class="price">₱ 799</span></article>
+        <article class="plant" data-type="shelf"><div class="plant__img" style="--c:#c8ecd8">🪴</div><h3>Planto Classic</h3><p>The all-rounder for any bookshelf.</p><span class="price">₱ 1,199</span></article>
+        <article class="plant" data-type="desk"><div class="plant__img" style="--c:#ffe9c7">🌼</div><h3>Planto Bloom</h3><p>Flowering variety with a cheerful glow.</p><span class="price">₱ 999</span></article>
+        <article class="plant" data-type="floor"><div class="plant__img" style="--c:#d3ecf5">🌴</div><h3>Planto Grand</h3><p>A statement piece for your living room.</p><span class="price">₱ 2,499</span></article>
+        <article class="plant" data-type="shelf"><div class="plant__img" style="--c:#f3e1f5">🌿</div><h3>Planto Trail</h3><p>Trailing vines that spill over shelves.</p><span class="price">₱ 1,299</span></article>
+        <article class="plant" data-type="floor"><div class="plant__img" style="--c:#e2efc2">🎍</div><h3>Planto Zen</h3><p>Calm, upright, and low-maintenance.</p><span class="price">₱ 1,999</span></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section--tint" id="reviews">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Reviews</span>
+        <h2>Loved by plant parents</h2>
+      </div>
+      <div class="cards cards--3">
+        <blockquote class="quote"><p>“I killed every plant I ever owned. Planto is still alive after three months!”</p><cite>— Ana, Quezon City</cite></blockquote>
+        <blockquote class="quote"><p>“The auto watering is a lifesaver. I travel a lot and my desk plant looks amazing.”</p><cite>— Marco, Makati</cite></blockquote>
+        <blockquote class="quote"><p>“It honestly makes my study space feel calmer. Great gift idea too.”</p><cite>— Bea, Parañaque</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="section order" id="order">
+    <div class="container order__grid">
+      <div>
+        <span class="eyebrow eyebrow--light">Order now</span>
+        <h2>Bring home your Planto</h2>
+        <p>Tell us where to send it and we’ll reserve your plant. Free delivery in Metro Manila.</p>
+        <ul class="ticks">
+          <li>30-day happy plant guarantee</li>
+          <li>Free refill pack with every order</li>
+          <li>Cash on delivery available</li>
+        </ul>
+      </div>
+      <form class="form" id="orderForm" novalidate>
+        <label>Full name
+          <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+          <small class="err" data-for="name"></small>
+        </label>
+        <label>Email
+          <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          <small class="err" data-for="email"></small>
+        </label>
+        <label>Choose your Planto
+          <select id="model" name="model" required>
+            <option value="">Select a plant…</option>
+            <option>Planto Mini – ₱799</option>
+            <option>Planto Classic – ₱1,199</option>
+            <option>Planto Bloom – ₱999</option>
+            <option>Planto Grand – ₱2,499</option>
+            <option>Planto Trail – ₱1,299</option>
+            <option>Planto Zen – ₱1,999</option>
+          </select>
+          <small class="err" data-for="model"></small>
+        </label>
+        <button type="submit" class="btn btn--block">Reserve my Planto</button>
+        <p class="form__ok" id="formOk" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container container--narrow">
+      <div class="section__head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Good questions</h2>
+      </div>
+      <details class="faq"><summary>How long does one water refill last?</summary><p>Up to 30 days, depending on the plant and room temperature.</p></details>
+      <details class="faq"><summary>Does Planto need electricity?</summary><p>It runs on a rechargeable battery that lasts about two months per charge via USB-C.</p></details>
+      <details class="faq"><summary>Can I use my own plant?</summary><p>Yes! Most small and medium houseplants fit the Planto pot.</p></details>
+      <details class="faq"><summary>What if my plant doesn’t thrive?</summary><p>Our 30-day happy plant guarantee has you covered with a free replacement.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <a href="#top" class="logo logo--light"><img class="logo__img" src="assets/logo.svg" alt="" width="40" height="36">Planto</a>
+      <p>Smart plant care for a healthier you.</p>
+    </div>
+    <p class="footer__credit">2D Animation Final Project &middot; Group 12 &middot; Built with Adobe Animate, HTML &amp; CSS</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Back to top" hidden>↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

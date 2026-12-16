@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="74 36 140 124" role="img" aria-label="Planto logo">
+  <defs>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb96b"/><stop offset="1" stop-color="#639d52"/>
+    </linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f6a42"/><stop offset="1" stop-color="#154a30"/>
+    </linearGradient>
+  </defs>
+  <path d="M79 72 C104 69 131 78 146 94 C152 113 153 136 152 157 C112 152 80 126 79 72 Z" fill="url(#gl)"/>
+  <path d="M208 40 C180 42 155 52 146 76 C140 100 150 128 160 152 C190 146 207 120 208 40 Z" fill="url(#gd)"/>
+  <path d="M180 78 C173 100 166 124 159 148" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

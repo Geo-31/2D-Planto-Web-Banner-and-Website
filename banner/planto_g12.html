@@ -17,14 +17,11 @@
 <script src="planto_g12.js"></script>
 <script>
 // Global Scripts
-	var _this = this;
-this.cta_btn.cursor = "pointer";
+	this.cta_btn.cursor = "pointer";
 this.cta_btn.addEventListener("click", function () {
   if (window.parent !== window && window.parent.plantoGoToOrder) {
-    // banner is inside the website: scroll to the order form
     window.parent.plantoGoToOrder();
   } else {
-    // banner opened on its own: go to the live website
     window.open("https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/", "_blank");
   }
 });</script>
@@ -56,7 +53,8 @@ function handleComplete(evt,comp) {
 		ss[ssMetadata[i].name] = new createjs.SpriteSheet( {"images": [queue.getResult(ssMetadata[i].name)], "frames": ssMetadata[i].frames} )
 	}
 	exportRoot = new lib.planto_g12_HTML5Canvas_Scene2();
-	stage = new lib.Stage(canvas);	
+	stage = new lib.Stage(canvas);
+	stage.enableMouseOver();	
 	//Registers the "tick" event listener.
 	fnStartAnimation = function() {
 		stage.addChild(exportRoot);

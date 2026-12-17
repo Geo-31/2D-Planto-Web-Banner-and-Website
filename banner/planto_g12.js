@@ -276,29 +276,6 @@ if (reversed == null) { reversed = false; }
 }).prototype = p = new cjs.MovieClip();
 
 
-(lib.Scene_2_CTA = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// CTA
-	this.instance = new lib.L4();
-	this.instance.setTransform(1.1,6);
-	this.instance._off = true;
-
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(37).to({_off:false},0).wait(1).to({rotation:0.522},0).wait(1).to({rotation:1.0387},0).wait(1).to({rotation:1.5441},0).wait(1).to({rotation:2.0331},0).wait(1).to({rotation:2.4995},0).wait(1).to({rotation:2.9389},0).wait(1).to({rotation:3.3451},0).wait(1).to({rotation:3.7156},0).wait(1).to({rotation:4.0443},0).wait(1).to({rotation:4.3292},0).wait(1).to({rotation:4.5677},0).wait(1).to({rotation:4.7545},0).wait(1).to({rotation:4.8906},0).wait(1).to({rotation:4.9722},0).wait(1).to({rotation:5.0002},0).wait(1).to({rotation:4.9722},0).wait(1).to({rotation:4.8906},0).wait(1).to({rotation:4.7545},0).wait(1).to({rotation:4.5677},0).wait(1).to({rotation:4.3292},0).wait(1).to({rotation:4.0443},0).wait(1).to({rotation:3.7156},0).wait(1).to({rotation:3.3451},0).wait(1).to({rotation:2.9389},0).wait(1).to({rotation:2.4995},0).wait(1).to({rotation:2.0331},0).wait(1).to({rotation:1.5441},0).wait(1).to({rotation:1.0387},0).wait(1).to({rotation:0.522},0).wait(1).to({rotation:0},0).wait(113));
-
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-
-
 (lib.Scene_2_circle4 = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
@@ -474,6 +451,29 @@ if (reversed == null) { reversed = false; }
 }).prototype = p = new cjs.MovieClip();
 
 
+(lib.CTA_btn_symbol = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.L4();
+	this.instance.setTransform(8.1,0,1,1,1.5441);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,807.8,321.5);
+
+
 (lib.___Camera___ = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
@@ -549,8 +549,7 @@ if (reversed == null) { reversed = false; }
 }).prototype = p = new cjs.MovieClip();
 
 
-// stage content:
-(lib.planto_g12_HTML5Canvas_Scene2 = function(mode,startPosition,loop,reversed) {
+(lib.Scene_2_cta_btn = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -561,7 +560,37 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	this.actionFrames = [179];
+	// cta_btn
+	this.instance = new lib.L4();
+	this.instance.setTransform(1.1,6);
+	this.instance._off = true;
+
+	this.CTA_btn = new lib.CTA_btn_symbol();
+	this.CTA_btn.name = "CTA_btn";
+	this.CTA_btn.setTransform(396.9,166.7,1,1,0,0,0,403.9,160.7);
+	new cjs.ButtonHelper(this.CTA_btn, 0, 1, 1);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.instance}]},37).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.CTA_btn}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).to({state:[{t:this.instance}]},1).wait(112));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(37).to({_off:false},0).wait(1).to({rotation:0.522},0).wait(1).to({rotation:1.0387},0).wait(1).to({rotation:1.5441},0).wait(1).to({rotation:2.0331},0).wait(1).to({rotation:2.4995},0).wait(1).to({rotation:2.9389},0).wait(1).to({rotation:3.3451},0).wait(1).to({rotation:3.7156},0).wait(1).to({rotation:4.0443},0).wait(1).to({rotation:4.3292},0).wait(1).to({rotation:4.5677},0).wait(1).to({rotation:4.7545},0).wait(1).to({rotation:4.8906},0).wait(1).to({rotation:4.9722},0).wait(1).to({rotation:5.0002},0).wait(1).to({rotation:4.9722},0).wait(1).to({rotation:4.8906},0).wait(1).to({rotation:4.7545},0).wait(1).to({rotation:4.5677},0).wait(1).to({rotation:4.3292},0).wait(1).to({rotation:4.0443},0).wait(1).to({rotation:3.7156},0).wait(1).to({rotation:3.3451},0).wait(1).to({rotation:2.9389},0).wait(1).to({rotation:2.4995},0).wait(1).to({rotation:2.0331},0).to({_off:true},1).wait(1).to({_off:false,rotation:1.0387},0).wait(1).to({rotation:0.522},0).wait(1).to({rotation:0},0).wait(1).to({x:1},0).wait(112));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+
+
+// stage content:
+(lib.planto_g12_HTML5Canvas_Scene2 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {cta_btn:0,"cta_btn":37,"cta_btn":38,"cta_btn":39,"cta_btn":40,"cta_btn":41,"cta_btn":42,"cta_btn":43,"cta_btn":44,"cta_btn":45,"cta_btn":46,"cta_btn":47,"cta_btn":48,"cta_btn":49,"cta_btn":50,"cta_btn":51,"cta_btn":52,"cta_btn":53,"cta_btn":54,"cta_btn":55,"cta_btn":56,"cta_btn":57,"cta_btn":58,"cta_btn":59,"cta_btn":60,"cta_btn":61,"cta_btn":62,"cta_btn":63,"cta_btn":64,"cta_btn":65,"cta_btn":66,"cta_btn":67,"cta_btn":68};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	this.actionFrames = [64,65,68,179];
 	this.___GetDepth___ = function(obj) {
 		var depth = obj.depth;
 		var cameraObj = this.___camera___instance;
@@ -592,12 +621,27 @@ if (reversed == null) { reversed = false; }
 	});
 
 	// timeline functions:
+	this.frame_64 = function() {
+		this.CTA_btn = this.cta_btn.CTA_btn;
+	}
+	this.frame_65 = function() {
+		this.CTA_btn = undefined;
+	}
+	this.frame_68 = function() {
+		this.addEventListener("click", function () {
+		  if (window.parent !== window && window.parent.plantoGoToOrder) {
+		    window.parent.plantoGoToOrder();
+		  } else {
+		    window.open("https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/", "_blank");
+		  }
+		});
+	}
 	this.frame_179 = function() {
 		this.___loopingOver___ = true;
 	}
 
 	// actions tween:
-	this.timeline.addTween(cjs.Tween.get(this).wait(179).call(this.frame_179).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this).wait(64).call(this.frame_64).wait(1).call(this.frame_65).wait(3).call(this.frame_68).wait(111).call(this.frame_179).wait(1));
 
 	// Camera
 	this.___camera___instance = new lib.___Camera___();
@@ -608,6 +652,18 @@ if (reversed == null) { reversed = false; }
 
 	this.timeline.addTween(cjs.Tween.get(this.___camera___instance).wait(180));
 
+	// cta_btn_obj_
+	this.cta_btn = new lib.Scene_2_cta_btn();
+	this.cta_btn.name = "cta_btn";
+	this.cta_btn.depth = 0;
+	this.cta_btn.isAttachedToCamera = 0
+	this.cta_btn.isAttachedToMask = 0
+	this.cta_btn.layerDepth = 0
+	this.cta_btn.layerIndex = 0
+	this.cta_btn.maskLayerName = 0
+
+	this.timeline.addTween(cjs.Tween.get(this.cta_btn).wait(180));
+
 	// Auto_Watering_obj_
 	this.Auto_Watering = new lib.Scene_2_Auto_Watering();
 	this.Auto_Watering.name = "Auto_Watering";
@@ -616,7 +672,7 @@ if (reversed == null) { reversed = false; }
 	this.Auto_Watering.isAttachedToCamera = 0
 	this.Auto_Watering.isAttachedToMask = 0
 	this.Auto_Watering.layerDepth = 0
-	this.Auto_Watering.layerIndex = 0
+	this.Auto_Watering.layerIndex = 1
 	this.Auto_Watering.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.Auto_Watering).wait(180));
@@ -629,7 +685,7 @@ if (reversed == null) { reversed = false; }
 	this.Adjust_to_Your_Light.isAttachedToCamera = 0
 	this.Adjust_to_Your_Light.isAttachedToMask = 0
 	this.Adjust_to_Your_Light.layerDepth = 0
-	this.Adjust_to_Your_Light.layerIndex = 1
+	this.Adjust_to_Your_Light.layerIndex = 2
 	this.Adjust_to_Your_Light.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.Adjust_to_Your_Light).wait(180));
@@ -642,7 +698,7 @@ if (reversed == null) { reversed = false; }
 	this.Mood_Boosting.isAttachedToCamera = 0
 	this.Mood_Boosting.isAttachedToMask = 0
 	this.Mood_Boosting.layerDepth = 0
-	this.Mood_Boosting.layerIndex = 2
+	this.Mood_Boosting.layerIndex = 3
 	this.Mood_Boosting.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.Mood_Boosting).wait(180));
@@ -655,7 +711,7 @@ if (reversed == null) { reversed = false; }
 	this.A_Healthier_You.isAttachedToCamera = 0
 	this.A_Healthier_You.isAttachedToMask = 0
 	this.A_Healthier_You.layerDepth = 0
-	this.A_Healthier_You.layerIndex = 3
+	this.A_Healthier_You.layerIndex = 4
 	this.A_Healthier_You.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.A_Healthier_You).wait(180));
@@ -668,7 +724,7 @@ if (reversed == null) { reversed = false; }
 	this.circle2.isAttachedToCamera = 0
 	this.circle2.isAttachedToMask = 0
 	this.circle2.layerDepth = 0
-	this.circle2.layerIndex = 4
+	this.circle2.layerIndex = 5
 	this.circle2.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.circle2).wait(180));
@@ -681,7 +737,7 @@ if (reversed == null) { reversed = false; }
 	this.circle4.isAttachedToCamera = 0
 	this.circle4.isAttachedToMask = 0
 	this.circle4.layerDepth = 0
-	this.circle4.layerIndex = 5
+	this.circle4.layerIndex = 6
 	this.circle4.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.circle4).wait(180));
@@ -694,7 +750,7 @@ if (reversed == null) { reversed = false; }
 	this.circle3.isAttachedToCamera = 0
 	this.circle3.isAttachedToMask = 0
 	this.circle3.layerDepth = 0
-	this.circle3.layerIndex = 6
+	this.circle3.layerIndex = 7
 	this.circle3.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.circle3).wait(180));
@@ -707,7 +763,7 @@ if (reversed == null) { reversed = false; }
 	this.circle1.isAttachedToCamera = 0
 	this.circle1.isAttachedToMask = 0
 	this.circle1.layerDepth = 0
-	this.circle1.layerIndex = 7
+	this.circle1.layerIndex = 8
 	this.circle1.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.circle1).wait(180));
@@ -720,7 +776,7 @@ if (reversed == null) { reversed = false; }
 	this.planto.isAttachedToCamera = 0
 	this.planto.isAttachedToMask = 0
 	this.planto.layerDepth = 0
-	this.planto.layerIndex = 8
+	this.planto.layerIndex = 9
 	this.planto.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.planto).wait(180));
@@ -733,22 +789,10 @@ if (reversed == null) { reversed = false; }
 	this.Shadow.isAttachedToCamera = 0
 	this.Shadow.isAttachedToMask = 0
 	this.Shadow.layerDepth = 0
-	this.Shadow.layerIndex = 9
+	this.Shadow.layerIndex = 10
 	this.Shadow.maskLayerName = 0
 
 	this.timeline.addTween(cjs.Tween.get(this.Shadow).wait(180));
-
-	// CTA_obj_
-	this.CTA = new lib.Scene_2_CTA();
-	this.CTA.name = "CTA";
-	this.CTA.depth = 0;
-	this.CTA.isAttachedToCamera = 0
-	this.CTA.isAttachedToMask = 0
-	this.CTA.layerDepth = 0
-	this.CTA.layerIndex = 10
-	this.CTA.maskLayerName = 0
-
-	this.timeline.addTween(cjs.Tween.get(this.CTA).wait(180));
 
 	// L2_obj_
 	this.L2 = new lib.Scene_2_L2();

@@ -629,11 +629,14 @@ if (reversed == null) { reversed = false; }
 	}
 	this.frame_68 = function() {
 		this.addEventListener("click", function () {
-		  if (window.parent !== window && window.parent.plantoGoToOrder) {
-		    window.parent.plantoGoToOrder();
-		  } else {
-		    window.open("https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/", "_blank");
-		  }
+		  var url = "https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/";
+		  try {
+		    if (window.parent !== window && window.parent.plantoGoToOrder) {
+		      window.parent.plantoGoToOrder();
+		      return;
+		    }
+		  } catch (e) {}
+		  window.open(url, "_blank");
 		});
 	}
 	this.frame_179 = function() {

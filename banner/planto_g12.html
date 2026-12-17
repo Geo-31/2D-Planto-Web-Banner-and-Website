@@ -17,13 +17,15 @@
 <script src="planto_g12.js"></script>
 <script>
 // Global Scripts
-	this.cta_btn.cursor = "pointer";
-this.cta_btn.addEventListener("click", function () {
-  if (window.parent !== window && window.parent.plantoGoToOrder) {
-    window.parent.plantoGoToOrder();
-  } else {
-    window.open("https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/", "_blank");
-  }
+	this.addEventListener("click", function () {
+  var url = "https://geo-31.github.io/2D-Planto-Web-Banner-and-Website/";
+  try {
+    if (window.parent !== window && window.parent.plantoGoToOrder) {
+      window.parent.plantoGoToOrder();
+      return;
+    }
+  } catch (e) {}
+  window.open(url, "_blank");
 });</script>
 <script>
 var canvas, stage, exportRoot, anim_container, dom_overlay_container, fnStartAnimation;
